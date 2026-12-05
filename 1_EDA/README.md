@@ -1,6 +1,6 @@
 # Exploratory Data Analysis w/ SQL: Job Market Analysis
 
-![Project 1 Overview](./1_1_Project1_EDA.png)
+![Project 1 Overview](../images/1_1_Project1_EDA.png)
 
 A SQL project analyzing the data engineer job market using real world job posting data. It demonstrates my ability to **write production-quality analytical SQL, design efficient quries, and turn bussiness question into data- driven insights**
 
@@ -22,7 +22,7 @@ Job market analyst need to answer questions like:
 - 🪙 **Best Trade-off:** *What is the optimal skill set balancing demand and compensation?*
 
 This project analyzes a **Data Warehouse** build using a star schema design. the warehouse structure consist of:  
-![Data Warehouse](./1_2_Data_Warehouse.png)
+![Data Warehouse](../images/1_2_Data_Warehouse.png)
 
 
 ## Tech Stack  
